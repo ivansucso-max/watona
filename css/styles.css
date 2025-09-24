@@ -10,3 +10,85 @@ body {
 img {
     max-width: 100%;
 }
+
+.navbar {
+    display: flex;
+    justify-content: center;
+}
+
+.nav-items{
+    display: flex;
+    column-gap: 3ch;
+    align-items: center;
+    padding-left: ;
+}
+
+.navbar a{
+    flex-basis: 10rem;
+}
+
+.nav-items li{
+    list-style: none;
+}
+
+.nav-items li a{
+    text-decoration: none;
+    color: #053477;
+}
+
+.nav-items li a:hover{
+    color:white;
+    background-color: rgb(0, 132, 255);
+    padding: 1ch;
+    border-radius: 3px;
+}
+
+.background-image{
+    background-image: url('../img/site-header-background.jpeg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    height: 1000px;
+    background-attachment: scroll;
+}
+    
+
+.background-image h1{
+    font-size: 5.8rem;
+    Color: #053477;
+    font-weight: normal;
+    padding-top: 10.1cm;
+    padding-left: 11.4cm;
+    padding-bottom: 10.7cm;
+    background-color: rgba(71, 71, 71, 0.4);
+    padding-right: 2cm;
+}
+
+
+
+.perfiles img{
+    width: 500px;
+    margin-top: 10px;
+}
+
+.perfiles div{
+    width: 200px;
+    text-align: center;
+}
+
+.perfiles{
+    display: flex;
+    column-gap: 20px;
+    justify-content: center;
+    padding: 20rem;
+}
+
+.perfiles h3{
+    color:#F75F1C;
+}
+
